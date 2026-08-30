@@ -1,6 +1,4 @@
 # Never commit real secrets
-.env
-.env.local
 *.env
 
 # Dependencies
@@ -21,3 +19,7 @@ mobile/web-build/
 # OS / editor cruft
 .DS_Store
 *.log
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
